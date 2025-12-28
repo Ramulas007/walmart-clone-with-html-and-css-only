@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walmart - Save Money. Live Better.</title>
+    <link rel="stylesheet" href="test.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="top-header">
+        <a href="#" class="logo">
+             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" viewBox="0 0 532.262 600" xml:space="preserve"> <!-- Example content: replace with your Illustrator paths --> <rect x="50" y="50" width="200" height="100" fill="blue"/> <circle cx="300" cy="300" r="80" fill="red"/> <text x="100" y="250" font-size="24" fill="black">Hello SVG</text> </svg>
+
+        </a>
+
+        <div class="pickup-pill">
+            <div class="pickup-icon">📱</div>
+            <div class="pickup-text">
+                <span class="pickup-title">Pickup or delivery?</span>
+                <span class="pickup-subtitle">Sacramento, 95829 • Sacramento Supe... ∨</span>
+            </div>
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search everything at Walmart online and in store">
+            <button class="search-btn">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+                    <path d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z" stroke="#004f9a" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M21 21l-5.2-5.2" stroke="#004f9a" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="header-icons">
+            <a href="#" class="header-icon">
+                <span class="icon-symbol">♡</span>
+                <span class="icon-label">Reorder</span>
+                <span class="icon-sublabel">My Items</span>
+            </a>
+            <a href="#" class="header-icon">
+                <span class="icon-symbol">👤</span>
+                <span class="icon-label">Sign In</span>
+                <span class="icon-sublabel">Account</span>
+            </a>
+            <a href="#" class="header-icon cart-icon">
+                <span class="icon-symbol">🛒</span>
+                <div class="cart-badge">0</div>
+                <span class="icon-price">$0.00</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <ul class="nav-links">
+            <li><a href="#">Departments</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Grocery & Essentials</a></li>
+            <li><a href="#">Holiday Toys</a></li>
+            <li><a href="#">Fashion</a></li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Electronics</a></li>
+            <li><a href="#">Registry</a></li>
+            <li><a href="#">ONE Debit</a></li>
+            <li><a href="#">Walmart+</a></li>
+        </ul>
+    </nav>
+
+    <!-- Deals Banner -->
+    <div class="deals-banner">
+        ⚡ Shop deals of the day | Save on holiday gifts | Free shipping on orders $35+
+    </div>
+
+    <!-- Main Banner Slider (CSS Only) -->
+    <!-- Banner Slider (Radio Button Hack) -->
+    <div class="hero-slider-container">
+        <!-- Hidden Radio Buttons -->
+        <input type="radio" name="slider" id="radio1" checked hidden>
+        <input type="radio" name="slider" id="radio2" hidden>
+        <input type="radio" name="slider" id="radio3" hidden>
+        <input type="radio" name="slider" id="radio4" hidden>
+        <input type="radio" name="slider" id="radio5" hidden>
+
+        <div class="hero-slider-inner">
+            <div class="slide" id="slide1">
+                <img src="banners/banners (1).jpg" alt="Banner 1">
+                <label for="radio5" class="slider-arrow arrow-prev">‹</label>
+                <label for="radio2" class="slider-arrow arrow-next">›</label>
+            </div>
+            <div class="slide" id="slide2">
+                <img src="banners/banners (2).jpg" alt="Banner 2">
+                <label for="radio1" class="slider-arrow arrow-prev">‹</label>
+                <label for="radio3" class="slider-arrow arrow-next">›</label>
+            </div>
+            <div class="slide" id="slide3">
+                <img src="banners/banners (3).jpg" alt="Banner 3">
+                <label for="radio2" class="slider-arrow arrow-prev">‹</label>
+                <label for="radio4" class="slider-arrow arrow-next">›</label>
+            </div>
+            <div class="slide" id="slide4">
+                <img src="banners/banners (4).jpg" alt="Banner 4">
+                <label for="radio3" class="slider-arrow arrow-prev">‹</label>
+                <label for="radio5" class="slider-arrow arrow-next">›</label>
+            </div>
+            <div class="slide" id="slide5">
+                <img src="banners/banners (5).jpg" alt="Banner 5">
+                <label for="radio4" class="slider-arrow arrow-prev">‹</label>
+                <label for="radio1" class="slider-arrow arrow-next">›</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Categories -->
+        <h2 class="section-title">Shop by category</h2>
+        <div class="category-grid">
+            <div class="category-card">
+                <div class="category-icon">🎄</div>
+                <h3>Holiday Shop</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🎁</div>
+                <h3>Gift Finder</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🎮</div>
+                <h3>Toys</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">👗</div>
+                <h3>Fashion</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🏠</div>
+                <h3>Home</h3>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">📱</div>
+                <h3>Electronics</h3>
+            </div>
+        </div>
+
+        <!-- Flash Picks -->
+        <h2 class="section-title">Flash picks ⚡</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image"><img src="tv.jpeg" alt="TV"></div>
+                <div class="product-info">
+                    <div class="product-price">$298<span class="product-price-cents">00</span></div>
+                    <div class="product-title">55" 4K UHD Smart TV with HDR</div>
+                    <div class="product-rating">★★★★★ (2,341)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img src="laptop.jpeg" alt="Laptop"></div>
+                <div class="product-info">
+                    <div class="product-price">$449<span class="product-price-cents">00</span></div>
+                    <div class="product-title">Laptop 15.6" Full HD, Intel Core i5</div>
+                    <div class="product-rating">★★★★☆ (1,892)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img src="headphone.jpeg" alt="Headphones"></div>
+                <div class="product-info">
+                    <div class="product-price">$79<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Wireless Noise Cancelling Headphones</div>
+                    <div class="product-rating">★★★★★ (5,621)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img src="watch.jpeg" alt="Smart Watch"></div>
+                <div class="product-info">
+                    <div class="product-price">$199<span class="product-price-cents">00</span></div>
+                    <div class="product-title">Smart Watch with Fitness Tracking</div>
+                    <div class="product-rating">★★★★☆ (3,456)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img src="camera.jpeg" alt="Camera"></div>
+                <div class="product-info">
+                    <div class="product-price">$549<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Digital Camera 24MP with 4K Video</div>
+                    <div class="product-rating">★★★★★ (987)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image"><img src="console.jpeg" alt="Gaming Console"></div>
+                <div class="product-info">
+                    <div class="product-price">$399<span class="product-price-cents">00</span></div>
+                    <div class="product-title">Gaming Console with 2 Controllers</div>
+                    <div class="product-rating">★★★★★ (4,123)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Task 2: Promo Grid 1 -->
+        <h2 class="section-title">Fresh for the new year</h2>
+        <div class="promo-grid">
+            <div class="grid-card large" style="background-image: url('task 2.png'); background-position: 0% 0%;"></div>
+            <div class="grid-col-mid">
+                <div class="grid-card small" style="background-image: url('task 2.png'); background-position: 40% 0%;">
+                </div>
+                <div class="grid-card small"
+                    style="background-image: url('task 2.png'); background-position: 40% 100%;"></div>
+            </div>
+            <div class="grid-card large" style="background-image: url('task 2.png'); background-position: 100% 0%;">
+            </div>
+        </div>
+
+        <!-- Task 5: End-of-year Clearance (Refined Structure) -->
+        <h2 class="section-title">End-of-year clearance picks</h2>
+        <div class="horizontal-scroll-container clearance-scroll">
+
+            <!-- Column 1: End-of-year clearance -->
+            <div class="clearance-column">
+                <div class="column-header">
+                    <h3>End-of-year clearance</h3>
+                    <a href="#">View all</a>
+                </div>
+                <!-- Item 1 -->
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="tv.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $35.79</span></div>
+                        <div class="price-was">$59.99</div>
+                        <div class="item-title">Flynow Kids Tool Set</div>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="camera.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $16.99</span></div>
+                        <div class="price-was">$32.99</div>
+                        <div class="item-title">Christmas Tree Decor</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Fashion clearance -->
+            <div class="clearance-column">
+                <div class="column-header">
+                    <h3>Fashion clearance</h3>
+                    <a href="#">View all</a>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="headphone.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $11.99</span></div>
+                        <div class="item-title">Oversized Sweatshirt</div>
+                    </div>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="watch.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $34.97</span></div>
+                        <div class="price-was">$49.99</div>
+                        <div class="item-title">WQD Womens Shoes</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 3: Seasonal decor -->
+            <div class="clearance-column">
+                <div class="column-header">
+                    <h3>Seasonal decor clearance</h3>
+                    <a href="#">View all</a>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="console.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $35.68</span></div>
+                        <div class="item-title">Ohmyroo 2/4/6...</div>
+                    </div>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="laptop.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $17.69</span></div>
+                        <div class="item-title">NUHRHY Over T...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 4: Tech clearance -->
+            <div class="clearance-column">
+                <div class="column-header">
+                    <h3>Tech clearance</h3>
+                    <a href="#">View all</a>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="tv.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $1,499.00</span></div>
+                        <div class="price-was">$1,999.00</div>
+                        <div class="item-title">SAMSUNG 77" Cla...</div>
+                    </div>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="laptop.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $263.00</span></div>
+                        <div class="price-was">$329.00</div>
+                        <div class="item-title">SuperBox S6 Max...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 5: Toy clearance -->
+            <div class="clearance-column">
+                <div class="column-header">
+                    <h3>Toy clearance</h3>
+                    <a href="#">View all</a>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="console.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">Now $48.00</span></div>
+                        <div class="price-was">$99.00</div>
+                        <div class="item-title">Disney Mickey a...</div>
+                    </div>
+                </div>
+                <div class="clearance-card-row">
+                    <div class="clearance-img-small"><img src="headphone.jpeg" alt="Item"></div>
+                    <div class="clearance-details">
+                        <div class="clearance-badge">Clearance</div>
+                        <div class="price-row"><span class="price-now">$29.95</span></div>
+                        <div class="item-title">Disney Doll Set</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Task 3: Featured Videos (Refined) -->
+        <h2 class="section-title">Featured in videos</h2>
+        <div class="video-section">
+            <div class="video-scroll-container">
+                <div class="video-card" id="vid1">
+                    <video src="video/video (1).mp4" muted loop onmouseover="this.play()"
+                        onmouseout="this.pause()"></video>
+                </div>
+                <div class="video-card" id="vid2">
+                    <video src="video/video (2).mp4" muted loop onmouseover="this.play()"
+                        onmouseout="this.pause()"></video>
+                </div>
+                <div class="video-card" id="vid3">
+                    <video src="video/video (3).mp4" muted loop onmouseover="this.play()"
+                        onmouseout="this.pause()"></video>
+                </div>
+                <div class="video-card" id="vid4">
+                    <video src="video/video (4).mp4" muted loop onmouseover="this.play()"
+                        onmouseout="this.pause()"></video>
+                </div>
+                <div class="video-card" id="vid5">
+                    <video src="video/video (5).mp4" muted loop onmouseover="this.play()"
+                        onmouseout="this.pause()"></video>
+                </div>
+                <div class="video-card" id="vid6">
+                    <video src="video/video (6).mp4" muted loop onmouseover="this.play()"
+                        onmouseout="this.pause()"></video>
+                </div>
+            </div>
+            <!-- Video Navigation Arrows (Anchor links to scroll) -->
+            <a href="#vid1" class="video-arrow video-prev">‹</a>
+            <a href="#vid6" class="video-arrow video-next">›</a>
+        </div>
+
+        <!-- Promo Banner -->
+        <div class="promo-banner">
+            <div class="promo-content">
+                <h2>Try Walmart+ free for 30 days</h2>
+                <p>Free delivery, member prices & more!</p>
+            </div>
+            <a href="#" class="banner-btn">Start Free Trial</a>
+        </div>
+
+        <!-- Home Essentials -->
+        <h2 class="section-title">Home essentials</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">🛋️</div>
+                <div class="product-info">
+                    <div class="product-price">$399<span class="product-price-cents">00</span></div>
+                    <div class="product-title">3-Seat Sofa with Storage</div>
+                    <div class="product-rating">★★★★☆ (756)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🛏️</div>
+                <div class="product-info">
+                    <div class="product-price">$179<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Queen Size Bed Frame with Headboard</div>
+                    <div class="product-rating">★★★★★ (1,234)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">☕</div>
+                <div class="product-info">
+                    <div class="product-price">$34<span class="product-price-cents">99</span></div>
+                    <div class="product-title">12-Cup Programmable Coffee Maker</div>
+                    <div class="product-rating">★★★★☆ (2,891)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🍳</div>
+                <div class="product-info">
+                    <div class="product-price">$89<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Non-Stick Cookware Set, 10 Pieces</div>
+                    <div class="product-rating">★★★★★ (3,567)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🧹</div>
+                <div class="product-info">
+                    <div class="product-price">$149<span class="product-price-cents">00</span></div>
+                    <div class="product-title">Cordless Stick Vacuum Cleaner</div>
+                    <div class="product-rating">★★★★☆ (1,945)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">💡</div>
+                <div class="product-info">
+                    <div class="product-price">$24<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Smart LED Light Bulbs, 4-Pack</div>
+                    <div class="product-rating">★★★★★ (4,678)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fashion Finds -->
+        <h2 class="section-title">Fashion finds</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">👕</div>
+                <div class="product-info">
+                    <div class="product-price">$12<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Men's Cotton T-Shirt, Pack of 3</div>
+                    <div class="product-rating">★★★★☆ (5,234)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">👖</div>
+                <div class="product-info">
+                    <div class="product-price">$24<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Women's Skinny Jeans</div>
+                    <div class="product-rating">★★★★★ (3,891)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">👟</div>
+                <div class="product-info">
+                    <div class="product-price">$39<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Athletic Running Shoes</div>
+                    <div class="product-rating">★★★★☆ (2,567)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">👗</div>
+                <div class="product-info">
+                    <div class="product-price">$29<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Women's Casual Summer Dress</div>
+                    <div class="product-rating">★★★★★ (1,678)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🧥</div>
+                <div class="product-info">
+                    <div class="product-price">$49<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Men's Hooded Winter Jacket</div>
+                    <div class="product-rating">★★★★☆ (987)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">👜</div>
+                <div class="product-info">
+                    <div class="product-price">$34<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Women's Crossbody Handbag</div>
+                    <div class="product-rating">★★★★★ (2,345)</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toys & Games -->
+        <h2 class="section-title">Toys & games</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">🧸</div>
+                <div class="product-info">
+                    <div class="product-price">$19<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Plush Teddy Bear, 18 inches</div>
+                    <div class="product-rating">★★★★★ (4,567)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🎲</div>
+                <div class="product-info">
+                    <div class="product-price">$24<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Family Board Game Night Collection</div>
+                    <div class="product-rating">★★★★☆ (1,234)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🚗</div>
+                <div class="product-info">
+                    <div class="product-price">$44<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Remote Control Car with Lights</div>
+                    <div class="product-rating">★★★★★ (2,891)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🪀</div>
+                <div class="product-info">
+                    <div class="product-price">$29<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Building Blocks Set, 500 Pieces</div>
+                    <div class="product-rating">★★★★★ (5,678)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🎨</div>
+                <div class="product-info">
+                    <div class="product-price">$17<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Arts & Crafts Creativity Kit</div>
+                    <div class="product-rating">★★★★☆ (3,456)</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🎪</div>
+                <div class="product-info">
+                    <div class="product-price">$59<span class="product-price-cents">99</span></div>
+                    <div class="product-title">Kids Play Tent with Tunnel</div>
+                    <div class="product-rating">★★★★★ (1,789)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Task 4: Promo Grid 2 (Before Footer) -->
+    <h2 class="section-title" style="margin-top: 50px;">More to explore</h2>
+    <div class="promo-grid">
+        <div class="grid-card large" style="background-image: url('before-footer.png'); background-position: 0% 0%;">
+        </div>
+        <div class="grid-col-mid">
+            <div class="grid-card small"
+                style="background-image: url('before-footer.png'); background-position: 40% 0%;"></div>
+            <div class="grid-card small"
+                style="background-image: url('before-footer.png'); background-position: 40% 100%;"></div>
+        </div>
+        <div class="grid-card large" style="background-image: url('before-footer.png'); background-position: 100% 0%;">
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h4>Get to Know Us</h4>
+                <ul>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">About Walmart</a></li>
+                    <li><a href="#">Our Suppliers</a></li>
+                    <li><a href="#">Store Locations</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Make Money with Us</h4>
+                <ul>
+                    <li><a href="#">Sell on Walmart</a></li>
+                    <li><a href="#">Become a Supplier</a></li>
+                    <li><a href="#">Advertise Your Products</a></li>
+                    <li><a href="#">Marketplace</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Walmart Services</h4>
+                <ul>
+                    <li><a href="#">Walmart+ Membership</a></li>
+                    <li><a href="#">Pickup & Delivery</a></li>
+                    <li><a href="#">Financial Services</a></li>
+                    <li><a href="#">Product Care Plans</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Let Us Help You</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Track Your Order</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Walmart. All Rights Reserved. | Privacy Policy | Terms of Use | CA Privacy Rights</p>
+        </div>
+    </footer>
+</body>
+
+</html>
